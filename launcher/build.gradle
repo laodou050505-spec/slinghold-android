@@ -21,10 +21,10 @@ android {
 
     defaultConfig {
         applicationId "com.tripoxr.papersiege"
-        versionName "0.2.1127"
+        versionName "0.2.1213"
         minSdk 29
         targetSdk 36
-        versionCode 112722
+        versionCode 121317
 
         ndk {
             abiFilters "arm64-v8a"
